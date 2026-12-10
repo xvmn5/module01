@@ -1,0 +1,19 @@
++--------------------------+-----------------------------+------------------------------------------+-----------------+
+| Benefit                  | Organisation                | Main conditions                          | Portal section  |
++--------------------------+-----------------------------+------------------------------------------+-----------------+
+| Work Mobility Pass       | Galactic Housing Fund       | Private company with at least 10         | §1              |
+|                          |                             | employees. Moving for work reasons.      |                 |
+|                          |                             | New home more than 70 km away or         |                 |
+|                          |                             | on another planet. Grant up to €1,500.   |                 |
++--------------------------+-----------------------------+------------------------------------------+-----------------+
+| Towel Grant              | Galactic Mobility Office    | Move main residence to another planet.   | §4              |
+|                          |                             | Income below €60,000. Apply within       |                 |
+|                          |                             | 3 months. Grant €800 plus starter kit.   |                 |
++--------------------------+-----------------------------+------------------------------------------+-----------------+
+| Moving costs deduction   | Galactic Tax Administration | Workplace relocation. Deduct actual      | §5              |
+|                          |                             | expenses instead of standard 10%.        |                 |
+|                          |                             | Keep receipts.                           |                 |
++--------------------------+-----------------------------+------------------------------------------+-----------------+
+| Employer contribution    | Your employer (Lumio)       | Depends on company or collective         | §6              |
+|                          |                             | agreement. Check with Human Resources.   |                 |
++--------------------------+-----------------------------+------------------------------------------+-----------------+
